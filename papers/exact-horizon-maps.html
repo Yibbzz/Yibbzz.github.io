@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact horizon maps on the bilinear DEM surface reveal systematic errors in horizon, sky view factor and openness tools | Nathan Leeks</title><meta name="description" content="A certified reference for horizon, sky view factor and openness, and the errors it finds in eight tools."><link rel="canonical" href="https://yibbzz.github.io/papers/exact-horizon-maps.html"><link rel="stylesheet" href="../style.css">
+<meta name="citation_title" content="Exact horizon maps on the bilinear DEM surface reveal systematic errors in horizon, sky view factor and openness tools">
+<meta name="citation_author" content="Leeks, Nathan">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0003-3692-3456">
+<meta name="citation_publication_date" content="2026/12/07">
+<meta name="citation_doi" content="10.5281/zenodo.24934732">
+<meta name="citation_publisher" content="Zenodo">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://yibbzz.github.io/papers/exact-horizon-maps.html">
+<meta name="citation_pdf_url" content="https://yibbzz.github.io/papers/Leeks2026_exact_horizon.pdf">
+<meta name="citation_keywords" content="horizon angle">
+<meta name="citation_keywords" content="sky view factor">
+<meta name="citation_keywords" content="topographic openness">
+<meta name="citation_keywords" content="digital elevation model">
+<meta name="citation_keywords" content="insolation">
+<meta name="citation_keywords" content="exact computation">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Exact horizon maps on the bilinear DEM surface reveal systematic errors in horizon, sky view factor and openness tools", "author": {"@type": "Person", "name": "Nathan Leeks", "@id": "https://orcid.org/0009-0003-3692-3456"}, "datePublished": "2026-12-07", "identifier": "https://doi.org/10.5281/zenodo.24934732", "url": "https://yibbzz.github.io/papers/exact-horizon-maps.html", "license": "https://creativecommons.org/licenses/by/4.0/", "abstract": "Horizon angles drive sky view factor (SVF), openness, cast shadows and sun hours. Most tools sample heights on or beside a few rays, unchecked against exact values. We compute a certified reference: the horizon of every grid cell, in any direction, on the bilinear surface, each certified to within 1e-7 degrees. Branch and bound over convex hulls makes it cheap: per direction and core it costs 0.85-1.9 times GRASS r.horizon or WhiteboxTools on rough terrain and up to 5 times on flat terrain. We measure eight tools on terrain from farmland to the Alps and 1 m LiDAR. Their errors are systematic and do not shrink with more directions: from 8 to 360 directions the azimuthal SVF error falls 500-fold, while SAGA's stays at 3.4-3.8e-3 from 8 to 64. Two mechanisms of opposite sign cause it: sampling along the ray misses peaks (horizons too low), and taking the nearest cell beside the ray finds points above it (too high). On real terrain the second usually wins; on terrain rough at the cell scale, the first. On a tilted plane SAGA's and RVT's openness are up to 4.4 degrees wrong, and on an Iron Age hillfort the error concentrates on the ramparts."}</script>
+</head><body><div class="page">
+<header><div class="wrap"><p><a href="../index.html">Nathan Leeks</a></p><h1>Exact horizon maps on the bilinear DEM surface reveal systematic errors in horizon, sky view factor and openness tools</h1>
+<p class="mut">Nathan Leeks, independent researcher. Preprint, 2026-12-07. Not peer-reviewed.</p>
+<ul class="links"><li><a href="Leeks2026_exact_horizon.pdf">Paper (PDF)</a></li><li><a href="https://doi.org/10.5281/zenodo.24934732">Zenodo record, code and data</a></li><li><a href="https://github.com/Yibbzz/viewshed">viewshed library</a></li></ul></div></header>
+<main class="wrap"><h2>Abstract</h2><p>Horizon angles drive sky view factor (SVF), openness, cast shadows and sun hours. Most tools sample heights on or beside a few rays, unchecked against exact values. We compute a certified reference: the horizon of every grid cell, in any direction, on the bilinear surface, each certified to within 1e-7 degrees. Branch and bound over convex hulls makes it cheap: per direction and core it costs 0.85-1.9 times GRASS r.horizon or WhiteboxTools on rough terrain and up to 5 times on flat terrain. We measure eight tools on terrain from farmland to the Alps and 1 m LiDAR. Their errors are systematic and do not shrink with more directions: from 8 to 360 directions the azimuthal SVF error falls 500-fold, while SAGA&#x27;s stays at 3.4-3.8e-3 from 8 to 64. Two mechanisms of opposite sign cause it: sampling along the ray misses peaks (horizons too low), and taking the nearest cell beside the ray finds points above it (too high). On real terrain the second usually wins; on terrain rough at the cell scale, the first. On a tilted plane SAGA&#x27;s and RVT&#x27;s openness are up to 4.4 degrees wrong, and on an Iron Age hillfort the error concentrates on the ramparts.</p><p class="mut">In this copy one 3D figure is stored as an image to keep the file small. The original PDF is on Zenodo.</p>
+<h2>Interactive figures</h2>
+<section class="fig" data-fig="c_3d"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="c_dir"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="c_slope"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="c_alg"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+
+<h2>Cite</h2><p>Leeks, N. (2026). Exact horizon maps on the bilinear DEM surface reveal systematic errors in horizon, sky view factor and openness tools. Zenodo. <a href="https://doi.org/10.5281/zenodo.24934732">https://doi.org/10.5281/zenodo.24934732</a></p><pre>@misc{leeks2026horizon,
+  author    = {Leeks, Nathan},
+  title     = {{Exact horizon maps on the bilinear DEM surface reveal systematic errors in horizon, sky view factor and openness tools}},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.24934732}
+}</pre>
+<p class="mut">Text and figures: CC BY 4.0.</p></main><footer class="wrap">[ <a href="../index.html">Back to the home page</a> ]<br>Last updated 29 December 2026</footer>
+<script src="../js/three.min.js"></script>
+<script src="../js/OrbitControls.js"></script>
+<script src="../data/c.js"></script>
+<script src="../data/c3d.js"></script>
+<script src="../js/figs.js"></script>
+
+</div></body></html>

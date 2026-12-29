@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point | Nathan Leeks</title><meta name="description" content="Line of sight computed exactly on the bilinear surface, faster than GRASS r.viewshed on one core."><link rel="canonical" href="https://yibbzz.github.io/papers/exact-viewshed.html"><link rel="stylesheet" href="../style.css">
+<meta name="citation_title" content="How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point">
+<meta name="citation_author" content="Leeks, Nathan">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0003-3692-3456">
+<meta name="citation_publication_date" content="2026/12/03">
+<meta name="citation_doi" content="10.5281/zenodo.24789795">
+<meta name="citation_publisher" content="Zenodo">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://yibbzz.github.io/papers/exact-viewshed.html">
+<meta name="citation_pdf_url" content="https://yibbzz.github.io/papers/Leeks2026_exact_viewshed.pdf">
+<meta name="citation_keywords" content="viewshed">
+<meta name="citation_keywords" content="line of sight">
+<meta name="citation_keywords" content="digital elevation model">
+<meta name="citation_keywords" content="bilinear interpolation">
+<meta name="citation_keywords" content="exact computation">
+<meta name="citation_keywords" content="floating-point">
+<meta name="citation_keywords" content="Coq">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point", "author": {"@type": "Person", "name": "Nathan Leeks", "@id": "https://orcid.org/0009-0003-3692-3456"}, "datePublished": "2026-12-03", "identifier": "https://doi.org/10.5281/zenodo.24789795", "url": "https://yibbzz.github.io/papers/exact-viewshed.html", "license": "https://creativecommons.org/licenses/by/4.0/", "abstract": "Viewshed programs treat a grid of heights as a surface, and the surface decides the answer. The method usually called exact, Franklin and Ray's R3, tests a sightline only where it crosses grid lines. We compute whole viewsheds exactly on the bilinear surface, cell interiors included. Along a ray, the elevation slope of a bilinear patch is α d + β + γ/d, so a patch's horizon has a closed form: R3's terms at the patch's faces plus one interior term. Each decision is made in floating point only when a certified error bound settles it, and otherwise in rational arithmetic; the rounding lemmas are machine-checked in Coq. R3 is the lower triangulation of the grid, so it can only show more visible cells than the bilinear surface. On 180 runs over ten real surfaces the excess, pooled per surface, is 0.22% (mostly sea) to 4.63% (a 30 m surface model of flat farmland); on one forested site it is 7.5 times larger on the canopy model than on the ground. Real horizons grow about like the square root of the number of patches. On one core the exact viewshed is ten times faster than GRASS r.viewshed."}</script>
+</head><body><div class="page">
+<header><div class="wrap"><p><a href="../index.html">Nathan Leeks</a></p><h1>How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point</h1>
+<p class="mut">Nathan Leeks, independent researcher. Preprint, 2026-12-03. Not peer-reviewed.</p>
+<ul class="links"><li><a href="Leeks2026_exact_viewshed.pdf">Paper (PDF)</a></li><li><a href="https://doi.org/10.5281/zenodo.24789795">Zenodo record, code and data</a></li><li><a href="https://yibbzz.github.io/exact-viewshed-paper/">Fjord and cell explorers</a></li><li><a href="https://github.com/Yibbzz/viewshed">viewshed library</a></li></ul></div></header>
+<main class="wrap"><h2>Abstract</h2><p>Viewshed programs treat a grid of heights as a surface, and the surface decides the answer. The method usually called exact, Franklin and Ray&#x27;s R3, tests a sightline only where it crosses grid lines. We compute whole viewsheds exactly on the bilinear surface, cell interiors included. Along a ray, the elevation slope of a bilinear patch is α d + β + γ/d, so a patch&#x27;s horizon has a closed form: R3&#x27;s terms at the patch&#x27;s faces plus one interior term. Each decision is made in floating point only when a certified error bound settles it, and otherwise in rational arithmetic; the rounding lemmas are machine-checked in Coq. R3 is the lower triangulation of the grid, so it can only show more visible cells than the bilinear surface. On 180 runs over ten real surfaces the excess, pooled per surface, is 0.22% (mostly sea) to 4.63% (a 30 m surface model of flat farmland); on one forested site it is 7.5 times larger on the canopy model than on the ground. Real horizons grow about like the square root of the number of patches. On one core the exact viewshed is ten times faster than GRASS r.viewshed.</p>
+<h2>Interactive figures</h2>
+<p>Two larger explorers have their own pages: <a href="https://yibbzz.github.io/exact-viewshed-paper/cell/">one cell, three surfaces</a> and the <a href="https://yibbzz.github.io/exact-viewshed-paper/fjord/">fjord viewshed explorer</a>.</p><section class="fig" data-fig="a_3d"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="a_runs"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="a_upper"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="a_res"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="a_hor"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+
+<h2>Cite</h2><p>Leeks, N. (2026). How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point. Zenodo. <a href="https://doi.org/10.5281/zenodo.24789795">https://doi.org/10.5281/zenodo.24789795</a></p><pre>@misc{leeks2026viewshed,
+  author    = {Leeks, Nathan},
+  title     = {{How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point}},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.24789795}
+}</pre>
+<p class="mut">Text and figures: CC BY 4.0.</p></main><footer class="wrap">[ <a href="../index.html">Back to the home page</a> ]<br>Last updated 29 December 2026</footer>
+<script src="../js/three.min.js"></script>
+<script src="../js/OrbitControls.js"></script>
+<script src="../data/a.js"></script>
+<script src="../js/figs.js"></script>
+
+</div></body></html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does a more accurate viewshed matter? Viewshed algorithm error against DEM error | Nathan Leeks</title><meta name="description" content="When does the choice of viewshed tool matter, and when does error in the elevation data swamp it?"><link rel="canonical" href="https://yibbzz.github.io/papers/does-exact-viewshed-matter.html"><link rel="stylesheet" href="../style.css">
+<meta name="citation_title" content="Does a more accurate viewshed matter? Viewshed algorithm error against DEM error">
+<meta name="citation_author" content="Leeks, Nathan">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0003-3692-3456">
+<meta name="citation_publication_date" content="2026/12/14">
+<meta name="citation_doi" content="10.5281/zenodo.25212010">
+<meta name="citation_publisher" content="Zenodo">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://yibbzz.github.io/papers/does-exact-viewshed-matter.html">
+<meta name="citation_pdf_url" content="https://yibbzz.github.io/papers/Leeks2026_Does_Exact_Viewshed_Matter.pdf">
+<meta name="citation_keywords" content="viewshed">
+<meta name="citation_keywords" content="probable viewshed">
+<meta name="citation_keywords" content="DEM error">
+<meta name="citation_keywords" content="Monte Carlo">
+<meta name="citation_keywords" content="algorithm error">
+<meta name="citation_keywords" content="exact computation">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Does a more accurate viewshed matter? Viewshed algorithm error against DEM error", "author": {"@type": "Person", "name": "Nathan Leeks", "@id": "https://orcid.org/0009-0003-3692-3456"}, "datePublished": "2026-12-14", "identifier": "https://doi.org/10.5281/zenodo.25212010", "url": "https://yibbzz.github.io/papers/does-exact-viewshed-matter.html", "license": "https://creativecommons.org/licenses/by/4.0/", "abstract": "Every viewshed is computed from a DEM that contains error, by a tool that approximates the line-of-sight test. If DEM error is much larger than the tool's error, a more accurate algorithm changes nothing that matters. With an exact viewshed on a stated surface (the bilinear interpolant of the grid) as reference, we measure both on the same DEM realisations: r.viewshed and GDAL on five terrains under three error models and a real survey difference, plus WhiteboxTools, SAGA and a 1 m urban surface model. With 1.6 m targets at product accuracy, DEM error dominates r.viewshed's error (0.1-0.4 of the DEM effect, except on flat terrain); between two real surveys of an Iron Age hillfort the viewshed changes by 1.7-1.8 %, against r.viewshed's 0.1-0.2 %. GDAL's error equals or exceeds the DEM effect on two of five terrains, and SAGA's is comparable to it or larger even with ground-level targets. On the urban surface model the tools' errors exceed the DEM effect only if the model's vertical error is below about 20 cm (r.viewshed) or 60 cm (GDAL). Ranking 16 random observers by visible area, the tools changed the best observer once in 34 comparisons. The tool matters in one further way: averaging over realisations does not remove its error, so a probable (Monte Carlo) viewshed carries the tool's mean signed error as a bias its probabilities do not show, positive for r.viewshed in 159 of 160 observer-terrain-target cases and negative for SAGA. Under a stated bound on DEM error, one error field per target gives the exact worst case, splitting the cells into certainly visible, certainly hidden and uncertain (supplement)."}</script>
+</head><body><div class="page">
+<header><div class="wrap"><p><a href="../index.html">Nathan Leeks</a></p><h1>Does a more accurate viewshed matter? Viewshed algorithm error against DEM error</h1>
+<p class="mut">Nathan Leeks, independent researcher. Preprint, 2026-12-14. Not peer-reviewed.</p>
+<ul class="links"><li><a href="Leeks2026_Does_Exact_Viewshed_Matter.pdf">Paper (PDF)</a></li><li><a href="https://doi.org/10.5281/zenodo.25212010">Zenodo record, code and data</a></li><li><a href="https://github.com/Yibbzz/viewshed">viewshed library</a></li></ul></div></header>
+<main class="wrap"><h2>Abstract</h2><p>Every viewshed is computed from a DEM that contains error, by a tool that approximates the line-of-sight test. If DEM error is much larger than the tool&#x27;s error, a more accurate algorithm changes nothing that matters. With an exact viewshed on a stated surface (the bilinear interpolant of the grid) as reference, we measure both on the same DEM realisations: r.viewshed and GDAL on five terrains under three error models and a real survey difference, plus WhiteboxTools, SAGA and a 1 m urban surface model. With 1.6 m targets at product accuracy, DEM error dominates r.viewshed&#x27;s error (0.1-0.4 of the DEM effect, except on flat terrain); between two real surveys of an Iron Age hillfort the viewshed changes by 1.7-1.8 %, against r.viewshed&#x27;s 0.1-0.2 %. GDAL&#x27;s error equals or exceeds the DEM effect on two of five terrains, and SAGA&#x27;s is comparable to it or larger even with ground-level targets. On the urban surface model the tools&#x27; errors exceed the DEM effect only if the model&#x27;s vertical error is below about 20 cm (r.viewshed) or 60 cm (GDAL). Ranking 16 random observers by visible area, the tools changed the best observer once in 34 comparisons. The tool matters in one further way: averaging over realisations does not remove its error, so a probable (Monte Carlo) viewshed carries the tool&#x27;s mean signed error as a bias its probabilities do not show, positive for r.viewshed in 159 of 160 observer-terrain-target cases and negative for SAGA. Under a stated bound on DEM error, one error field per target gives the exact worst case, splitting the cells into certainly visible, certainly hidden and uncertain (supplement).</p>
+<h2>Interactive figures</h2>
+<section class="fig" data-fig="e_3d"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="e_dem"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="e_bias"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="e_obs"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="e_mc"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="e_urban"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="e_ex"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+
+<h2>Cite</h2><p>Leeks, N. (2026). Does a more accurate viewshed matter? Viewshed algorithm error against DEM error. Zenodo. <a href="https://doi.org/10.5281/zenodo.25212010">https://doi.org/10.5281/zenodo.25212010</a></p><pre>@misc{leeks2026matter,
+  author    = {Leeks, Nathan},
+  title     = {{Does a more accurate viewshed matter? Viewshed algorithm error against DEM error}},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25212010}
+}</pre>
+<p class="mut">Text and figures: CC BY 4.0.</p></main><footer class="wrap">[ <a href="../index.html">Back to the home page</a> ]<br>Last updated 29 December 2026</footer>
+<script src="../js/three.min.js"></script>
+<script src="../js/OrbitControls.js"></script>
+<script src="../data/e.js"></script>
+<script src="../data/e3d.js"></script>
+<script src="../data/emc.js"></script>
+<script src="../data/eex.js"></script>
+<script src="../js/figs.js"></script>
+
+</div></body></html>
