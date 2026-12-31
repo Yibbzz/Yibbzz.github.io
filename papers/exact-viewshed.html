@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="q6W2Cq_T6BjTb-7-wQhkvFaJvmiDd8F9mV34K_cNdUs"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point | Nathan Leeks</title><meta name="description" content="Line of sight computed exactly on the bilinear surface, faster than GRASS r.viewshed on one core."><link rel="canonical" href="https://yibbzz.github.io/papers/exact-viewshed.html"><link rel="stylesheet" href="../style.css?v=2538926a">
+<title>How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point | Nathan Leeks</title><meta name="description" content="Line of sight computed exactly on the bilinear surface, faster than GRASS r.viewshed on one core."><link rel="canonical" href="https://yibbzz.github.io/papers/exact-viewshed.html"><link rel="stylesheet" href="../style.css?v=f96c4f48">
 <meta name="citation_title" content="How exact is the exact viewshed? Line of sight on the bilinear surface, with certified floating point">
 <meta name="citation_author" content="Leeks, Nathan">
 <meta name="citation_author_orcid" content="https://orcid.org/0009-0003-3692-3456">
@@ -24,7 +24,9 @@
 <ul class="links"><li><a href="Leeks2026_exact_viewshed.pdf">Paper (PDF)</a></li><li><a href="https://doi.org/10.5281/zenodo.24789795">Zenodo record, code and data</a></li><li><a href="https://yibbzz.github.io/exact-viewshed-paper/">Fjord and cell explorers</a></li><li><a href="https://github.com/Yibbzz/viewshed">viewshed library</a></li></ul></div></header>
 <main class="wrap"><h2>Abstract</h2><p>Viewshed programs treat a grid of heights as a surface, and the surface decides the answer. The method usually called exact, Franklin and Ray&#x27;s R3, tests a sightline only where it crosses grid lines. We compute whole viewsheds exactly on the bilinear surface, cell interiors included. Along a ray, the elevation slope of a bilinear patch is α d + β + γ/d, so a patch&#x27;s horizon has a closed form: R3&#x27;s terms at the patch&#x27;s faces plus one interior term. Each decision is made in floating point only when a certified error bound settles it, and otherwise in rational arithmetic; the rounding lemmas are machine-checked in Coq. R3 is the lower triangulation of the grid, so it can only show more visible cells than the bilinear surface. On 180 runs over ten real surfaces the excess, pooled per surface, is 0.22% (mostly sea) to 4.63% (a 30 m surface model of flat farmland); on one forested site it is 7.5 times larger on the canopy model than on the ground. Real horizons grow about like the square root of the number of patches. On one core the exact viewshed is ten times faster than GRASS r.viewshed.</p>
 <h2>Interactive figures</h2>
-<p>Two larger explorers have their own pages: <a href="https://yibbzz.github.io/exact-viewshed-paper/cell/">one cell, three surfaces</a> and the <a href="https://yibbzz.github.io/exact-viewshed-paper/fjord/">fjord viewshed explorer</a>.</p><section class="fig" data-fig="a_3d"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="a_cell"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
+<section class="fig" data-fig="a_fjord"><noscript>This figure needs JavaScript.</noscript></section>
+<section class="fig" data-fig="a_3d"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
 <section class="fig" data-fig="a_runs"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
 <section class="fig" data-fig="a_upper"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
 <section class="fig" data-fig="a_res"><noscript>This figure needs JavaScript. The PDF has a static version.</noscript></section>
@@ -42,6 +44,6 @@
 <script src="../js/three.min.js?v=eb854986"></script>
 <script src="../js/OrbitControls.js?v=98d0f30d"></script>
 <script src="../data/a.js?v=15b754bd"></script>
-<script src="../js/figs.js?v=9116fe0b"></script>
+<script src="../js/figs.js?v=457aa3c2"></script>
 
 </div></body></html>

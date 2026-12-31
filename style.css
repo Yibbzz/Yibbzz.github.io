@@ -29,4 +29,5 @@ button,select{font:13px Verdana,Geneva,Arial,sans-serif;color:#000;background:#d
 .tk,.ax{font-family:Verdana,Geneva,Arial,sans-serif;font-size:11px}.zero{stroke:#444}.ctl{font-size:15px}
 pre{background:#f4f1e4;border:1px solid #999;border-radius:0;font:13px/1.45 "Courier New",Courier,monospace}th,td{border:1px solid #999;padding:3px 8px}th{background:#ece9d8;color:#000}
 footer{margin:26px 0 0;padding:12px 24px!important;border-top:3px double #000080;text-align:center;max-width:none;color:#444}hr{border:0;border-top:1px solid #999}
-@media(max-width:640px){.wrap{padding:0 12px}.fig{padding:10px 8px}}
+@media(max-width:640px){.wrap{padding:0 12px}.fig{padding:10px 8px}}.say{margin:10px 0 6px}.sls{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:2px 20px;margin:10px 0 0}.sls .sl{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.8em}.sls input{width:100%;min-width:0}
+@media(max-width:400px){.sls{grid-template-columns:1fr}}
